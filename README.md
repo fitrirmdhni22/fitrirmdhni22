@@ -9,4 +9,4 @@
 
 ---
 
-> “Pelan-pelan asal jalan, lebih baik daripada diam.”
+> Pelan-pelan asal jalan, lebih baik daripada diam.
