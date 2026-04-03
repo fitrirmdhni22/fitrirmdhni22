@@ -5,7 +5,7 @@
 ## 📫 Kontak
 - GitHub: https://github.com/fitrirmdhni22 
 - LinkedIn: https://www.linkedin.com/in/ftrmdhny
-- Instagram: https://www.instagram.com/ftrmdhany
+- Instagram: https://www.instagram.com/fr.itwave
 
 ---
 
